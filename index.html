@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Know Your Abbreviations</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="quiz-container">
+
+    <h1>Know Your Abbreviations</h1>
+
+    <p id="progress">Question 1 of 7</p>
+
+<div class="progress-track" aria-hidden ="true">
+  <div id="progress-fill"></div>
+</div>
+
+
+    <h2 id="question">Loading question...</h2>
+
+    <div id="answers"></div>
+
+    <p id="feedback" role="status"></p>
+
+    <p id="score">Score: 0 / 7</p>
+
+    <button id="next-btn" type="button" hidden>
+      Next Question
+    </button>
+
+    <button id="try-again" type="button" hidden>
+      Restart Quiz
+    </button>
+
+  </main>
+
+</body>
+</html>
+
